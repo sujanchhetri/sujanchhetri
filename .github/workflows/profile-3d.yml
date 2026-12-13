@@ -1,4 +1,4 @@
-name: Generate 3D contribution graph
+name: Generate profile graphs
 on:
   schedule: [{ cron: "0 18 * * *" }]
   workflow_dispatch:
@@ -10,6 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Activity graph
+        run: python3 scripts/activity.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}

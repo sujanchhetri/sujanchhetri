@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sujanchhetri&bg_color=0d1117&color=58a6ff&line=3fb950&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=8" />
+  <img width="100%" src="./assets/activity.svg" alt="contribution activity graph" />
 </p>
 
 ## 🐍
