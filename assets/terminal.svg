@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400">
+<style>
+text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:15px;white-space:pre}
+.l{opacity:0}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+.cur{animation:blink 1s step-end infinite}
+.l0{animation:show 0s 0.60s forwards}
+.c0{animation:type0 0.42s steps(6) 0.95s forwards}@keyframes type0{to{transform:translateX(54.2px)}}
+.l1{animation:show 0s 1.72s forwards}
+.l2{animation:show 0s 1.89s forwards}
+.c2{animation:type2 0.98s steps(14) 2.24s forwards}@keyframes type2{to{transform:translateX(126.4px)}}
+.l3{animation:show 0s 3.57s forwards}
+.l4{animation:show 0s 3.74s forwards}
+.l5{animation:show 0s 3.91s forwards}
+.l6{animation:show 0s 4.08s forwards}
+.l7{animation:show 0s 4.25s forwards}
+.l8{animation:show 0s 4.42s forwards}
+.c8{animation:type8 0.91s steps(13) 4.77s forwards}@keyframes type8{to{transform:translateX(117.4px)}}
+.l9{animation:show 0s 6.03s forwards}
+.l10{animation:show 0s 6.20s forwards}
+.c10{animation:type10 0.77s steps(11) 6.55s forwards}@keyframes type10{to{transform:translateX(99.3px)}}
+.l11{animation:show 0s 7.67s forwards}
+.lend{animation:show 0s 7.84s forwards}
+</style>
+<defs><clipPath id="w"><rect width="880" height="400" rx="12"/></clipPath>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs>
+<g clip-path="url(#w)">
+<rect width="880" height="400" fill="#0d1117"/>
+<rect width="880" height="40" fill="#161b22"/>
+<rect y="40" width="880" height="2" fill="url(#g)"/>
+<circle cx="22" cy="20" r="6.5" fill="#ff5f57"/><circle cx="44" cy="20" r="6.5" fill="#febc2e"/><circle cx="66" cy="20" r="6.5" fill="#28c840"/>
+<text x="440.0" y="25" text-anchor="middle" fill="#8b949e" style="font-size:13px">sujan@delta — zsh</text>
+<g class="l l0"><text x="24" y="78"><tspan fill="#3fb950">sujan</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">delta</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text><rect class="c0" x="158.4" y="61" width="66.2" height="22" fill="#0d1117"/></g>
+<g class="l l1"><text x="24" y="102"><tspan fill="#e6edf3">Sujan Chhetri</tspan><tspan fill="#8b949e"> · IT Engineer · Darwin, NT</tspan></text></g>
+<g class="l l2"><text x="24" y="126"><tspan fill="#3fb950">sujan</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">delta</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat stack.json</tspan></text><rect class="c2" x="158.4" y="109" width="138.4" height="22" fill="#0d1117"/></g>
+<g class="l l3"><text x="24" y="150"><tspan fill="#e6edf3">{</tspan></text></g>
+<g class="l l4"><text x="24" y="174"><tspan fill="#ff7b72">  &quot;web&quot;</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">&quot;Node.js&quot;, &quot;Express&quot;, &quot;MongoDB&quot;, &quot;React&quot;, &quot;WordPress&quot;</tspan><tspan fill="#e6edf3">],</tspan></text></g>
+<g class="l l5"><text x="24" y="198"><tspan fill="#ff7b72">  &quot;ops&quot;</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">&quot;Odoo ERP&quot;, &quot;Linux&quot;, &quot;Docker&quot;, &quot;Tailscale&quot;</tspan><tspan fill="#e6edf3">],</tspan></text></g>
+<g class="l l6"><text x="24" y="222"><tspan fill="#ff7b72">  &quot;data&quot;</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">&quot;SQL&quot;, &quot;Power BI&quot;</tspan><tspan fill="#e6edf3">]</tspan></text></g>
+<g class="l l7"><text x="24" y="246"><tspan fill="#e6edf3">}</tspan></text></g>
+<g class="l l8"><text x="24" y="270"><tspan fill="#3fb950">sujan</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">delta</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ls ~/projects</tspan></text><rect class="c8" x="158.4" y="253" width="129.4" height="22" fill="#0d1117"/></g>
+<g class="l l9"><text x="24" y="294"><tspan fill="#58a6ff">najus-digital/  </tspan><tspan fill="#58a6ff">nepal-dynasties/  </tspan><tspan fill="#58a6ff">au-rental-affordability/  </tspan><tspan fill="#58a6ff">homelab/</tspan></text></g>
+<g class="l l10"><text x="24" y="318"><tspan fill="#3fb950">sujan</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">delta</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./status.sh</tspan></text><rect class="c10" x="158.4" y="301" width="111.3" height="22" fill="#0d1117"/></g>
+<g class="l l11"><text x="24" y="342"><tspan fill="#3fb950">● </tspan><tspan fill="#e6edf3">building  </tspan><tspan fill="#d29922">● </tspan><tspan fill="#e6edf3">learning data analytics  </tspan><tspan fill="#d2a8ff">● </tspan><tspan fill="#e6edf3">coffee: ∞</tspan></text></g>
+<g class="l lend"><text x="24" y="366"><tspan fill="#3fb950">sujan</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">delta</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan></text><rect class="cur" x="159.4" y="351" width="9" height="18" fill="#e6edf3"/></g>
+</g>
+<rect x=".5" y=".5" width="879" height="399" rx="12" fill="none" stroke="#30363d"/>
+</svg>
