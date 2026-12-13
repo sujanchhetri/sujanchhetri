@@ -1,8 +1,8 @@
 <!-- Animated wave header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=200&section=header&text=Sujan%20Chhetri&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=IT%20Engineer%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Homelab%20Tinkerer&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=200&section=header&text=Sujan%20Chhetri&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=IT%20Support%20%E2%86%92%20SysAdmin%20%E2%80%A2%20Homelab%20%E2%80%A2%20Automation&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=3FB950&center=true&vCenter=true&width=620&lines=%3E+Building+WordPress+sites+%26+plugins+%40+Najus+Digital;%3E+Wrangling+Odoo+ERP+for+real-world+ops;%3E+Running+a+homelab+on+an+old+laptop+%F0%9F%A7%AA;%3E+Learning+SQL+%2B+Power+BI+%F0%9F%93%8A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=3FB950&center=true&vCenter=true&width=640&lines=%3E+Building+a+Windows+Server+%2B+AD+homelab;%3E+Automating+the+boring+stuff+with+PowerShell;%3E+Managing+devices+with+M365+%2B+Intune;%3E+Self-hosting+on+Ubuntu+Server+%2B+Docker;%3E+Supporting+Odoo+ERP+in+production" />
 </p>
 
 <p align="center">
@@ -19,10 +19,44 @@
 ## ⚡ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,mongodb,react,php,wordpress,mysql,html,css&theme=dark&perline=11" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,git,github,githubactions,vscode,figma&theme=dark&perline=11" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,docker,azure,nginx,git,githubactions&theme=dark&perline=10" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intune-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" />
+  <img src="https://img.shields.io/badge/CasaOS-1E1E1E?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white" />
+  <img src="https://img.shields.io/badge/ITIL_4-5B2C6F?style=flat-square&logoColor=white" />
+</p>
+
+<details>
+<summary>🌐 Also builds for the web (Najus Digital)</summary>
+<br/>
+<p align="center"><img src="https://skillicons.dev/icons?i=js,nodejs,php,wordpress,mysql,html,css&theme=dark" /></p>
+</details>
+
+## 🗺️ SysAdmin roadmap
+
+| Homelab project | What it proves | Status |
+|---|---|---|
+| 🏢 Mini company network | Windows Server, AD DS, DNS/DHCP, Group Policy | ![](https://img.shields.io/badge/-up_next-d29922?style=flat-square) |
+| ⚙️ PowerShell onboarding script | Bulk user creation, groups, licences | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| ☁️ M365 tenant setup | Entra ID, Exchange Online, MFA, Conditional Access | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| 💾 Backup & recovery drill | Backups, restore testing, runbooks | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| 🔷 Azure mini environment | VNets, VMs, RBAC, cost control | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| 🏠 Home server "delta" | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
+
+**Certs** &nbsp;
+![](https://img.shields.io/badge/Google_IT_Support-✓-3fb950?style=flat-square&logo=google&logoColor=white)
+![](https://img.shields.io/badge/MS_IT_Support_Specialist-✓-3fb950?style=flat-square&logo=microsoft&logoColor=white)
+![](https://img.shields.io/badge/ITIL_4_Foundation-✓-3fb950?style=flat-square)
+![](https://img.shields.io/badge/MD--102-next-d29922?style=flat-square&logo=microsoft&logoColor=white)
+![](https://img.shields.io/badge/AZ--104-planned-30363d?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ## 🧊 Contributions in 3D
 
