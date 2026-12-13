@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://sujanchhetri.github.io"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=3FB950" /></a>
+  <a href="https://www.linkedin.com/in/sujanchhetri/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
   <a href="https://najusdigital.com"><img src="https://img.shields.io/badge/najusdigital.com-0d1117?style=for-the-badge&logo=wordpress&logoColor=58A6FF" /></a>
   <a href="https://blogue.tech"><img src="https://img.shields.io/badge/blogue.tech-0d1117?style=for-the-badge&logo=hashnode&logoColor=3FB950" /></a>
   <img src="https://komarev.com/ghpvc/?username=sujanchhetri&color=1f6feb&style=for-the-badge&label=views" />
