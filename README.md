@@ -30,6 +30,11 @@
   <a href="https://sujanchhetri.github.io"><b>sujanchhetri.github.io</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
 </p>
 
+## 🚀 Latest projects
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
+
 ## ⚡ Stack
 
 <p align="center">

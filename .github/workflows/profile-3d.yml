@@ -1,4 +1,4 @@
-name: Generate profile graphs
+name: Daily profile update
 on:
   schedule: [{ cron: "0 18 * * *" }]
   workflow_dispatch:
@@ -10,6 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Latest projects
+        run: python3 scripts/projects.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
