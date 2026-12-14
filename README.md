@@ -33,6 +33,16 @@
 ## 🚀 Latest projects
 
 <!-- PROJECTS:START -->
+| Project | What it is | Language | Updated |
+|---|---|---|---|
+| [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujanchhetri.github.io/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
+| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujanchhetri.github.io/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
+| [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](https://sujanchhetri.github.io/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
+| [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) |  | HTML | 2026-12-14 |
+| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujanchhetri.github.io/anime-watch-order/) |  | HTML | 2026-12-14 |
+| [**au-rental-affordability**](https://github.com/sujanchhetri/au-rental-affordability) |  |  | 2026-11-02 |
+
+<sub>Auto-updated daily by GitHub Actions · last run 14 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
