@@ -2,6 +2,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=200&section=header&text=Sujan%20Chhetri&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=IT%20Support%20%E2%86%92%20SysAdmin%20%E2%80%A2%20Homelab%20%E2%80%A2%20Automation&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <p align="center">
+  <a href="https://sujanchhetri.github.io"><img src="./assets/sujan.webp" width="150" alt="Sujan Chhetri" /></a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=3FB950&center=true&vCenter=true&width=640&lines=%3E+Building+a+Windows+Server+%2B+AD+homelab;%3E+Automating+the+boring+stuff+with+PowerShell;%3E+Managing+devices+with+M365+%2B+Intune;%3E+Self-hosting+on+Ubuntu+Server+%2B+Docker;%3E+Supporting+Odoo+ERP+in+production" />
 </p>
 
@@ -18,10 +22,18 @@
   <img src="./assets/terminal.svg" width="100%" alt="terminal intro" />
 </p>
 
+## 🌐 Portfolio
+
+<p align="center">
+  <a href="https://sujanchhetri.github.io"><img src="./assets/portfolio-preview.jpg" width="100%" alt="Portfolio site preview" /></a>
+  <br/>
+  <a href="https://sujanchhetri.github.io"><b>sujanchhetri.github.io</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
+</p>
+
 ## ⚡ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,docker,azure,nginx,git,githubactions&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,python,docker,azure,git,githubactions&theme=dark&perline=10" />
 </p>
 
 <p align="center">
@@ -46,12 +58,12 @@
 | Homelab project | What it proves | Status |
 |---|---|---|
 | 🏢 Mini company network | Windows Server, AD DS, DNS/DHCP, Group Policy | ![](https://img.shields.io/badge/-up_next-d29922?style=flat-square) |
-| ⚙️ PowerShell onboarding script | Bulk user creation, groups, licences | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| ⚙️ [PowerShell onboarding script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/New-LabUsers.ps1) | Bulk user creation, OUs, groups | ![](https://img.shields.io/badge/-drafted-d29922?style=flat-square) |
 | ☁️ M365 tenant setup | Entra ID, Exchange Online, MFA, Conditional Access | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 💾 Backup & recovery drill | Backups, restore testing, runbooks | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 🔷 Azure mini environment | VNets, VMs, RBAC, cost control | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
-| 🏠 Home server "delta" | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
+| 🏠 Home server "delta" ([backup script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/delta-backup.sh)) | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 
 **Certs** &nbsp;
 ![](https://img.shields.io/badge/Google_IT_Support-✓-3fb950?style=flat-square&logo=google&logoColor=white)
