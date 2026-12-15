@@ -42,6 +42,16 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 </p>
 
 <!-- SERIES:START -->
+| # | Site | What it does | Status |
+|---|---|---|---|
+| 1 | [**site-status**](https://sujanchhetri.github.io/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 2 | **sysadmin-toolkit** · [code](https://github.com/sujanchhetri/sysadmin-toolkit) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+| 3 | **outage-timeline** · [code](https://github.com/sujanchhetri/outage-timeline) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+| 4 | **self-hosting-atlas** · [code](https://github.com/sujanchhetri/self-hosting-atlas) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+| 5 | **linux-command-trainer** · [code](https://github.com/sujanchhetri/linux-command-trainer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+| 6 | **ports-protocols-explorer** · [code](https://github.com/sujanchhetri/ports-protocols-explorer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+
+<sub>Status checked daily by GitHub Actions · last run 15 Dec 2026</sub>
 <!-- SERIES:END -->
 
 ## 🚀 Latest projects
@@ -49,14 +59,12 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Updated |
 |---|---|---|---|
-| [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujanchhetri.github.io/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
-| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujanchhetri.github.io/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
+| [**keystrum**](https://github.com/sujanchhetri/keystrum) · [live](https://sujanchhetri.github.io/keystrum/) | Typing tutor played like a rhythm game — letters fall down finger-coloured lanes, Guitar Hero style. Web, Windows, macOS & Linux (Rust + Tauri). | HTML | 2026-12-15 |
+| [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) · [live](https://sujanchhetri.github.io/nepal-cricket-journey/) | The Rhinos' Journey: Nepal cricket from 1946 to today on an animated timeline. 20 sourced milestones, player cards, filters, and a share card for every moment. Built with Rust + TypeScript. | HTML | 2026-12-14 |
 | [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](https://sujanchhetri.github.io/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
-| [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) |  | HTML | 2026-12-14 |
-| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujanchhetri.github.io/anime-watch-order/) |  | HTML | 2026-12-14 |
-| [**au-rental-affordability**](https://github.com/sujanchhetri/au-rental-affordability) |  |  | 2026-11-02 |
+| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujanchhetri.github.io/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 14 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 15 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
