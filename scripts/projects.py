@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 
 Q = """query($l:String!){user(login:$l){
   pinnedItems(first:6,types:REPOSITORY){nodes{...on Repository{...R}}}
-  repositories(first:12,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{...R}}}}
+  repositories(first:30,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{...R}}}}
 fragment R on Repository{name description url homepageUrl stargazerCount pushedAt primaryLanguage{name}}"""
 SKIP = {"sujanchhetri", "sujanchhetri.github.io"}
 SERIES = ["site-status", "sysadmin-toolkit", "outage-timeline",
