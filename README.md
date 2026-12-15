@@ -30,6 +30,20 @@
   <a href="https://sujanchhetri.github.io"><b>sujanchhetri.github.io</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
 </p>
 
+## 🛠️ Sysadmin site series
+
+Six small sites, each showing one part of running systems, built with Rust, TypeScript and GitHub Actions and hosted on GitHub Pages. First up is **[site-status](https://sujanchhetri.github.io/site-status/)**, an uptime page for my own websites. It checks each site every 15 minutes and shows 90-day uptime bars, response times, SSL expiry countdowns and an incident log.
+
+<p align="center">
+  <a href="https://sujanchhetri.github.io/site-status/"><img src="./assets/site-status.jpg" width="100%" alt="site-status uptime page" /></a>
+  <br/>
+  <img src="https://github.com/sujanchhetri/site-status/actions/workflows/probe.yml/badge.svg" alt="Probe" />
+  <img src="https://github.com/sujanchhetri/site-status/actions/workflows/check.yml/badge.svg" alt="Build check" />
+</p>
+
+<!-- SERIES:START -->
+<!-- SERIES:END -->
+
 ## 🚀 Latest projects
 
 <!-- PROJECTS:START -->
@@ -48,7 +62,7 @@
 ## ⚡ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,python,docker,azure,git,githubactions&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,powershell,bash,python,rust,ts,docker,azure,git,githubactions&theme=dark&perline=10" />
 </p>
 
 <p align="center">
@@ -78,6 +92,7 @@
 | 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 💾 Backup & recovery drill | Backups, restore testing, runbooks | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 🔷 Azure mini environment | VNets, VMs, RBAC, cost control | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
+| 📟 [Uptime monitoring (site-status)](https://sujanchhetri.github.io/site-status/) | GitHub Actions probes, uptime history, SSL expiry, incident log | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 | 🏠 Home server "delta" ([backup script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/delta-backup.sh)) | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 
 **Certs** &nbsp;
