@@ -1,6 +1,6 @@
 name: Generate contribution snake
 on:
-  schedule: [{ cron: "0 */12 * * *" }]
+  schedule: [{ cron: "41 */12 * * *" }]
   workflow_dispatch:
   push: { branches: [main] }
 permissions:
@@ -9,7 +9,7 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      - uses: Platane/snk/svg-only@v3   # JavaScript build: no Docker Hub pull, so no rate-limit failures
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
