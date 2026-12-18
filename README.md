@@ -94,9 +94,11 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 
 ## 🗺️ SysAdmin roadmap
 
+Every lab has a step-by-step guide, scripts and a write-up in **[sysadmin-labs](https://github.com/sujanchhetri/sysadmin-labs)**, built on my home server.
+
 | Homelab project | What it proves | Status |
 |---|---|---|
-| 🏢 Mini company network | Windows Server, AD DS, DNS/DHCP, Group Policy | ![](https://img.shields.io/badge/-up_next-d29922?style=flat-square) |
+| 🏢 [Mini company network](https://github.com/sujanchhetri/sysadmin-labs/tree/main/01-mini-company-network) | Windows Server, AD DS, DNS/DHCP, Group Policy | ![](https://img.shields.io/badge/-up_next-d29922?style=flat-square) |
 | ⚙️ [PowerShell onboarding script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/New-LabUsers.ps1) | Bulk user creation, OUs, groups | ![](https://img.shields.io/badge/-drafted-d29922?style=flat-square) |
 | ☁️ M365 tenant setup | Entra ID, Exchange Online, MFA, Conditional Access | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
