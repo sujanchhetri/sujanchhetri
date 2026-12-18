@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=200&section=header&text=Sujan%20Chhetri&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=IT%20Support%20%E2%86%92%20SysAdmin%20%E2%80%A2%20Homelab%20%E2%80%A2%20Automation&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <p align="center">
-  <a href="https://sujanchhetri.github.io"><img src="./assets/sujan.webp" width="150" alt="Sujan Chhetri" /></a>
+  <a href="https://sujan.najusdigital.com"><img src="./assets/sujan.webp" width="150" alt="Sujan Chhetri" /></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sujanchhetri.github.io"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=3FB950" /></a>
+  <a href="https://sujan.najusdigital.com"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=3FB950" /></a>
   <a href="https://www.linkedin.com/in/sujanchhetri/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
   <a href="https://najusdigital.com"><img src="https://img.shields.io/badge/najusdigital.com-0d1117?style=for-the-badge&logo=wordpress&logoColor=58A6FF" /></a>
   <a href="https://blogue.tech"><img src="https://img.shields.io/badge/blogue.tech-0d1117?style=for-the-badge&logo=hashnode&logoColor=3FB950" /></a>
@@ -25,17 +25,17 @@
 ## 🌐 Portfolio
 
 <p align="center">
-  <a href="https://sujanchhetri.github.io"><img src="./assets/portfolio-preview.jpg" width="100%" alt="Portfolio site preview" /></a>
+  <a href="https://sujan.najusdigital.com"><img src="./assets/portfolio-preview.jpg" width="100%" alt="Portfolio site preview" /></a>
   <br/>
-  <a href="https://sujanchhetri.github.io"><b>sujanchhetri.github.io</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
+  <a href="https://sujan.najusdigital.com"><b>sujan.najusdigital.com</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
 </p>
 
 ## 🛠️ Sysadmin site series
 
-Six small sites, each showing one part of running systems, built with Rust, TypeScript and GitHub Actions and hosted on GitHub Pages. First up is **[site-status](https://sujanchhetri.github.io/site-status/)**, an uptime page for my own websites. It checks each site every 15 minutes and shows 90-day uptime bars, response times, SSL expiry countdowns and an incident log.
+Six small sites, each showing one part of running systems, built with Rust, TypeScript and GitHub Actions and hosted on GitHub Pages. First up is **[site-status](https://sujan.najusdigital.com/site-status/)**, an uptime page for my own websites. It checks each site every 15 minutes and shows 90-day uptime bars, response times, SSL expiry countdowns and an incident log.
 
 <p align="center">
-  <a href="https://sujanchhetri.github.io/site-status/"><img src="./assets/site-status.jpg" width="100%" alt="site-status uptime page" /></a>
+  <a href="https://sujan.najusdigital.com/site-status/"><img src="./assets/site-status.jpg" width="100%" alt="site-status uptime page" /></a>
   <br/>
   <img src="https://github.com/sujanchhetri/site-status/actions/workflows/probe.yml/badge.svg" alt="Probe" />
   <img src="https://github.com/sujanchhetri/site-status/actions/workflows/check.yml/badge.svg" alt="Build check" />
@@ -44,11 +44,11 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <!-- SERIES:START -->
 | # | Site | What it does | Status |
 |---|---|---|---|
-| 1 | [**site-status**](https://sujanchhetri.github.io/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 2 | [**sysadmin-toolkit**](https://sujanchhetri.github.io/sysadmin-toolkit/) · [code](https://github.com/sujanchhetri/sysadmin-toolkit) | Offline sysadmin calculators (subnet, chmod, cron, timestamps, bytes, passwords). Rust compiled to WebAssembly. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 3 | [**outage-timeline**](https://sujanchhetri.github.io/outage-timeline/) · [code](https://github.com/sujanchhetri/outage-timeline) | Famous internet & IT outages on an animated incident-room timeline, with root causes and lessons for sysadmins | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 4 | [**self-hosting-atlas**](https://sujanchhetri.github.io/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) | Searchable guide to 40 self-hosted apps with official specs, compose snippets and a build-your-stack planner | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 5 | [**linux-command-trainer**](https://sujanchhetri.github.io/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 1 | [**site-status**](https://sujan.najusdigital.com/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 2 | [**sysadmin-toolkit**](https://sujan.najusdigital.com/sysadmin-toolkit/) · [code](https://github.com/sujanchhetri/sysadmin-toolkit) | Offline sysadmin calculators (subnet, chmod, cron, timestamps, bytes, passwords). Rust compiled to WebAssembly. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 3 | [**outage-timeline**](https://sujan.najusdigital.com/outage-timeline/) · [code](https://github.com/sujanchhetri/outage-timeline) | Famous internet & IT outages on an animated incident-room timeline, with root causes and lessons for sysadmins | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 4 | [**self-hosting-atlas**](https://sujan.najusdigital.com/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) | Searchable guide to 40 self-hosted apps with official specs, compose snippets and a build-your-stack planner | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 5 | [**linux-command-trainer**](https://sujan.najusdigital.com/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 6 | **ports-protocols-explorer** · [code](https://github.com/sujanchhetri/ports-protocols-explorer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
 
 <sub>Status checked daily by GitHub Actions · last run 18 Dec 2026</sub>
@@ -60,11 +60,11 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | Project | What it is | Language | Updated |
 |---|---|---|---|
 | [**keystrum**](https://github.com/sujanchhetri/keystrum) · [live](https://sujanchhetri.itch.io/keystrum) | Typing tutor played like a rhythm game — letters fall down finger-coloured lanes, Guitar Hero style. Web, Windows, macOS & Linux (Rust + Tauri). | HTML | 2026-12-15 |
-| [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) · [live](https://sujanchhetri.github.io/nepal-cricket-journey/) | The Rhinos' Journey: Nepal cricket from 1946 to today on an animated timeline. 20 sourced milestones, player cards, filters, and a share card for every moment. Built with Rust + TypeScript. | HTML | 2026-12-14 |
-| [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](https://sujanchhetri.github.io/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
-| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujanchhetri.github.io/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
-| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujanchhetri.github.io/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
-| [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujanchhetri.github.io/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
+| [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) · [live](https://sujan.najusdigital.com/nepal-cricket-journey/) | The Rhinos' Journey: Nepal cricket from 1946 to today on an animated timeline. 20 sourced milestones, player cards, filters, and a share card for every moment. Built with Rust + TypeScript. | HTML | 2026-12-14 |
+| [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](https://sujan.najusdigital.com/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
+| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujan.najusdigital.com/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
+| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujan.najusdigital.com/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
+| [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujan.najusdigital.com/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
 
 <sub>Auto-updated daily by GitHub Actions · last run 18 Dec 2026</sub>
 <!-- PROJECTS:END -->
@@ -104,7 +104,7 @@ Every lab has a step-by-step guide, scripts and a write-up in **[sysadmin-labs](
 | 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 💾 Backup & recovery drill | Backups, restore testing, runbooks | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 🔷 Azure mini environment | VNets, VMs, RBAC, cost control | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
-| 📟 [Uptime monitoring (site-status)](https://sujanchhetri.github.io/site-status/) | GitHub Actions probes, uptime history, SSL expiry, incident log | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
+| 📟 [Uptime monitoring (site-status)](https://sujan.najusdigital.com/site-status/) | GitHub Actions probes, uptime history, SSL expiry, incident log | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 | 🏠 Home server "delta" ([backup script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/delta-backup.sh)) | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 
 **Certs** &nbsp;

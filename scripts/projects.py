@@ -7,6 +7,8 @@ Q = """query($l:String!){user(login:$l){
   repositories(first:30,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{...R}}}}
 fragment R on Repository{name description url homepageUrl stargazerCount pushedAt primaryLanguage{name}}"""
 SKIP = {"sujanchhetri", "sujanchhetri.github.io"}
+SITE = "https://sujan.najusdigital.com/"   # custom domain of the GitHub Pages sites
+on_site = lambda u: re.sub(r"^https://sujanchhetri\.github\.io/", SITE, u or "", flags=re.I)
 SERIES = ["site-status", "sysadmin-toolkit", "outage-timeline",
           "self-hosting-atlas", "linux-command-trainer", "ports-protocols-explorer"]
 
@@ -26,7 +28,7 @@ for r in user["pinnedItems"]["nodes"] + user["repositories"]["nodes"]:
     seen.add(r["name"])
     desc = (r["description"] or "").replace("|", "\\|")
     lang = (r["primaryLanguage"] or {}).get("name", "")
-    live = f" · [live]({r['homepageUrl']})" if r["homepageUrl"] else ""
+    live = f" · [live]({on_site(r['homepageUrl'])})" if r["homepageUrl"] else ""
     stars = f" ⭐{r['stargazerCount']}" if r["stargazerCount"] else ""
     rows.append(f"| [**{r['name']}**]({r['url']}){live} | {desc} | {lang}{stars} | {r['pushedAt'][:10]} |")
     if len(rows) == 6:
@@ -43,7 +45,7 @@ srows = []
 for i, name in enumerate(SERIES):
     r = sd.get(f"r{i}") or {}
     live = r and not r.get("isEmpty", True)
-    site = r.get("homepageUrl") or f"https://{login}.github.io/{name}/"
+    site = on_site(r.get("homepageUrl")) or f"{SITE}{name}/"
     desc = (r.get("description") or "").replace("|", "\\|")
     status = "![](https://img.shields.io/badge/-live-3fb950?style=flat-square)" if live else "![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square)"
     link = f"[**{name}**]({site})" if live else f"**{name}**"
