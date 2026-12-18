@@ -47,11 +47,11 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | 1 | [**site-status**](https://sujanchhetri.github.io/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 2 | [**sysadmin-toolkit**](https://sujanchhetri.github.io/sysadmin-toolkit/) · [code](https://github.com/sujanchhetri/sysadmin-toolkit) | Offline sysadmin calculators (subnet, chmod, cron, timestamps, bytes, passwords). Rust compiled to WebAssembly. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 3 | [**outage-timeline**](https://sujanchhetri.github.io/outage-timeline/) · [code](https://github.com/sujanchhetri/outage-timeline) | Famous internet & IT outages on an animated incident-room timeline, with root causes and lessons for sysadmins | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 4 | [**self-hosting-atlas**](https://sujanchhetri.github.io/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) |  | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 4 | [**self-hosting-atlas**](https://sujanchhetri.github.io/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) | Searchable guide to 40 self-hosted apps with official specs, compose snippets and a build-your-stack planner | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 5 | **linux-command-trainer** · [code](https://github.com/sujanchhetri/linux-command-trainer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
 | 6 | **ports-protocols-explorer** · [code](https://github.com/sujanchhetri/ports-protocols-explorer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
 
-<sub>Status checked daily by GitHub Actions · last run 17 Dec 2026</sub>
+<sub>Status checked daily by GitHub Actions · last run 18 Dec 2026</sub>
 <!-- SERIES:END -->
 
 ## 🚀 Latest projects
@@ -66,7 +66,7 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujanchhetri.github.io/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
 | [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujanchhetri.github.io/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 17 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 18 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
