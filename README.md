@@ -44,14 +44,14 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <!-- SERIES:START -->
 | # | Site | What it does | Status |
 |---|---|---|---|
-| 1 | [**site-status**](https://sujan.najusdigital.com/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 2 | [**sysadmin-toolkit**](https://sujan.najusdigital.com/sysadmin-toolkit/) · [code](https://github.com/sujanchhetri/sysadmin-toolkit) | Offline sysadmin calculators (subnet, chmod, cron, timestamps, bytes, passwords). Rust compiled to WebAssembly. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 3 | [**outage-timeline**](https://sujan.najusdigital.com/outage-timeline/) · [code](https://github.com/sujanchhetri/outage-timeline) | Famous internet & IT outages on an animated incident-room timeline, with root causes and lessons for sysadmins | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 4 | [**self-hosting-atlas**](https://sujan.najusdigital.com/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) | Searchable guide to 40 self-hosted apps with official specs, compose snippets and a build-your-stack planner | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 5 | [**linux-command-trainer**](https://sujan.najusdigital.com/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
-| 6 | **ports-protocols-explorer** · [code](https://github.com/sujanchhetri/ports-protocols-explorer) |  | ![](https://img.shields.io/badge/-coming_soon-30363d?style=flat-square) |
+| 1 | [**site-status**](http://sujan.najusdigital.com/site-status/) · [code](https://github.com/sujanchhetri/site-status) | Uptime for Sujan Chhetri's sites, checked every 15 min by GitHub Actions | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 2 | [**sysadmin-toolkit**](http://sujan.najusdigital.com/sysadmin-toolkit/) · [code](https://github.com/sujanchhetri/sysadmin-toolkit) | Offline sysadmin calculators (subnet, chmod, cron, timestamps, bytes, passwords). Rust compiled to WebAssembly. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 3 | [**outage-timeline**](http://sujan.najusdigital.com/outage-timeline/) · [code](https://github.com/sujanchhetri/outage-timeline) | Famous internet & IT outages on an animated incident-room timeline, with root causes and lessons for sysadmins | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 4 | [**self-hosting-atlas**](http://sujan.najusdigital.com/self-hosting-atlas/) · [code](https://github.com/sujanchhetri/self-hosting-atlas) | Searchable guide to 40 self-hosted apps with official specs, compose snippets and a build-your-stack planner | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 5 | [**linux-command-trainer**](http://sujan.najusdigital.com/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
+| 6 | [**ports-protocols-explorer**](http://sujan.najusdigital.com/ports-protocols-explorer/) · [code](https://github.com/sujanchhetri/ports-protocols-explorer) | Interactive explorer of 64 network ports and 6 animated protocol flows, sourced from IANA and the RFCs | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 
-<sub>Status checked daily by GitHub Actions · last run 19 Dec 2026</sub>
+<sub>Status checked daily by GitHub Actions · last run 20 Dec 2026</sub>
 <!-- SERIES:END -->
 
 ## 🚀 Latest projects
@@ -59,14 +59,14 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Updated |
 |---|---|---|---|
+| [**tech-career-roadmap**](https://github.com/sujanchhetri/tech-career-roadmap) · [live](http://sujan.najusdigital.com/tech-career-roadmap/) | Find your path into tech: a 9-question quiz that matches you with 21 tech careers and gives you a step-by-step roadmap, plus job market and visa notes for 14 countries. | TypeScript | 2026-12-20 |
 | [**keystrum**](https://github.com/sujanchhetri/keystrum) · [live](https://sujanchhetri.itch.io/keystrum) | Typing tutor played like a rhythm game — letters fall down finger-coloured lanes, Guitar Hero style. Web, Windows, macOS & Linux (Rust + Tauri). | HTML | 2026-12-15 |
 | [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) · [live](https://sujan.najusdigital.com/nepal-cricket-journey/) | The Rhinos' Journey: Nepal cricket from 1946 to today on an animated timeline. 20 sourced milestones, player cards, filters, and a share card for every moment. Built with Rust + TypeScript. | HTML | 2026-12-14 |
-| [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](https://sujan.najusdigital.com/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
-| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](https://sujan.najusdigital.com/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
-| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](https://sujan.najusdigital.com/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
-| [**doomsday-watch-tree**](https://github.com/sujanchhetri/doomsday-watch-tree) · [live](https://sujan.najusdigital.com/doomsday-watch-tree/) | Watch-order tree for Avengers: Doomsday: the 15 MCU titles to see first, in pure HTML + CSS | HTML | 2026-12-13 |
+| [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](http://sujan.najusdigital.com/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
+| [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](http://sujan.najusdigital.com/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
+| [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](http://sujan.najusdigital.com/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 19 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 20 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
