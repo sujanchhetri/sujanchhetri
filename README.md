@@ -51,7 +51,7 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | 5 | [**linux-command-trainer**](http://sujan.najusdigital.com/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 6 | [**ports-protocols-explorer**](http://sujan.najusdigital.com/ports-protocols-explorer/) · [code](https://github.com/sujanchhetri/ports-protocols-explorer) | Interactive explorer of 64 network ports and 6 animated protocol flows, sourced from IANA and the RFCs | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 
-<sub>Status checked daily by GitHub Actions · last run 20 Dec 2026</sub>
+<sub>Status checked daily by GitHub Actions · last run 21 Dec 2026</sub>
 <!-- SERIES:END -->
 
 ## 🚀 Latest projects
@@ -66,7 +66,7 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](http://sujan.najusdigital.com/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
 | [**game-of-the-year-timeline**](https://github.com/sujanchhetri/game-of-the-year-timeline) · [live](http://sujan.najusdigital.com/game-of-the-year-timeline/) | Animated timeline of every Game of the Year winner and nominee at The Game Awards (2014–2026), plus BAFTA, DICE, Golden Joystick and GDC. Built with Rust, HTML + CSS & TypeScript . | HTML | 2026-12-13 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 20 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 21 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
