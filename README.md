@@ -51,7 +51,7 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 | 5 | [**linux-command-trainer**](http://sujan.najusdigital.com/linux-command-trainer/) · [code](https://github.com/sujanchhetri/linux-command-trainer) | Interactive Linux command trainer: 80 commands in 12 real-world scenarios, an animated CRT terminal, a quiz and a printable cheat sheet. | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 | 6 | [**ports-protocols-explorer**](http://sujan.najusdigital.com/ports-protocols-explorer/) · [code](https://github.com/sujanchhetri/ports-protocols-explorer) | Interactive explorer of 64 network ports and 6 animated protocol flows, sourced from IANA and the RFCs | ![](https://img.shields.io/badge/-live-3fb950?style=flat-square) |
 
-<sub>Status checked daily by GitHub Actions · last run 24 Dec 2026</sub>
+<sub>Status checked daily by GitHub Actions · last run 25 Dec 2026</sub>
 <!-- SERIES:END -->
 
 ## 🚀 Latest projects
@@ -59,14 +59,14 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Updated |
 |---|---|---|---|
-| [**namlo-road-to-everest**](https://github.com/sujanchhetri/namlo-road-to-everest) · [live](http://sujan.najusdigital.com/namlo-road-to-everest/) | A 2D platformer set across Nepal, named after the head strap porters use to carry a doko basket. World 1 is Pokhara. Plain JavaScript modules on a canvas, no build step and no game library. | JavaScript | 2026-12-24 |
+| [**namlo-road-to-everest**](https://github.com/sujanchhetri/namlo-road-to-everest) · [live](http://sujan.najusdigital.com/namlo-road-to-everest/) | Named after the head strap porters use to carry a doko basket. Your grandfather carried loads to Everest Base Camp all his life but never stood on the summit, and he will not say why. Take his khada and the flag of Nepal there for him, and find the missing pages of his notebook on the way. | JavaScript | 2026-12-25 |
+| [**keystrum**](https://github.com/sujanchhetri/keystrum) · [live](https://sujanchhetri.itch.io/keystrum) | Typing tutor played like a rhythm game — letters fall down finger-coloured lanes, Guitar Hero style. Web, Windows, macOS & Linux (Rust + Tauri). | HTML | 2026-12-25 |
 | [**tech-career-roadmap**](https://github.com/sujanchhetri/tech-career-roadmap) · [live](http://sujan.najusdigital.com/tech-career-roadmap/) | Find your path into tech: a 9-question quiz that matches you with 21 tech careers and gives you a step-by-step roadmap, plus job market and visa notes for 14 countries. | TypeScript | 2026-12-20 |
-| [**keystrum**](https://github.com/sujanchhetri/keystrum) · [live](https://sujanchhetri.itch.io/keystrum) | Typing tutor played like a rhythm game — letters fall down finger-coloured lanes, Guitar Hero style. Web, Windows, macOS & Linux (Rust + Tauri). | HTML | 2026-12-15 |
 | [**nepal-cricket-journey**](https://github.com/sujanchhetri/nepal-cricket-journey) · [live](https://sujan.najusdigital.com/nepal-cricket-journey/) | The Rhinos' Journey: Nepal cricket from 1946 to today on an animated timeline. 20 sourced milestones, player cards, filters, and a share card for every moment. Built with Rust + TypeScript. | HTML | 2026-12-14 |
 | [**nepal-dynasties**](https://github.com/sujanchhetri/nepal-dynasties) · [live](http://sujan.najusdigital.com/nepal-dynasties/) | Interactive timeline of Nepal's dynasties and rulers, from the legendary Gopal kings to the Republic, with BS/AD dates. Pure HTML,CSS,TypeScript & Rust. 🇳🇵 | HTML | 2026-12-14 |
 | [**anime-watch-order**](https://github.com/sujanchhetri/anime-watch-order) · [live](http://sujan.najusdigital.com/anime-watch-order/) | 📺 Anime watch orders: One Piece, Jujutsu Kaisen and Demon Slayer, with canon and filler marked, films placed where they belong, skip lists, a progress tracker that remembers your episodes, and time left to watch. Built with Rust + TypeScript. | HTML | 2026-12-14 |
 
-<sub>Auto-updated daily by GitHub Actions · last run 24 Dec 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run 25 Dec 2026</sub>
 <!-- PROJECTS:END -->
 
 ## ⚡ Stack
