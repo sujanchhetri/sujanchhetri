@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=3FB950&center=true&vCenter=true&width=640&lines=%3E+Building+a+Windows+Server+%2B+AD+homelab;%3E+Automating+the+boring+stuff+with+PowerShell;%3E+Managing+devices+with+M365+%2B+Intune;%3E+Self-hosting+on+Ubuntu+Server+%2B+Docker;%3E+Supporting+Odoo+ERP+in+production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=3FB950&center=true&vCenter=true&width=640&lines=%3E+Automating+the+boring+stuff+with+PowerShell;%3E+Managing+devices+with+M365+%2B+Intune;%3E+Self-hosting+on+Ubuntu+Server+%2B+Docker;%3E+Supporting+Odoo+ERP+in+production" />
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 <p align="center">
   <a href="https://sujan.najusdigital.com"><img src="./assets/portfolio-preview.jpg" width="100%" alt="Portfolio site preview" /></a>
   <br/>
-  <a href="https://sujan.najusdigital.com"><b>sujan.najusdigital.com</b></a>: homelab map, sysadmin roadmap, lab scripts and live GitHub stats
+  <a href="https://sujan.najusdigital.com"><b>sujan.najusdigital.com</b></a>: homelab map, running projects, lab scripts and live GitHub stats
 </p>
 
 ## 🛠️ Sysadmin site series
@@ -92,18 +92,10 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 <p align="center"><img src="https://skillicons.dev/icons?i=js,nodejs,php,wordpress,mysql,html,css&theme=dark" /></p>
 </details>
 
-## 🗺️ SysAdmin roadmap
-
-Every lab has a step-by-step guide, scripts and a write-up in **[sysadmin-labs](https://github.com/sujanchhetri/sysadmin-labs)**, built on my home server.
+## 🏠 Homelab and certs
 
 | Homelab project | What it proves | Status |
 |---|---|---|
-| 🏢 [Mini company network](https://github.com/sujanchhetri/sysadmin-labs/tree/main/01-mini-company-network) | Windows Server, AD DS, DNS/DHCP, Group Policy | ![](https://img.shields.io/badge/-up_next-d29922?style=flat-square) |
-| ⚙️ [PowerShell onboarding script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/New-LabUsers.ps1) | Bulk user creation, OUs, groups | ![](https://img.shields.io/badge/-drafted-d29922?style=flat-square) |
-| ☁️ M365 tenant setup | Entra ID, Exchange Online, MFA, Conditional Access | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
-| 💻 Intune device management | Enrolment, compliance, app deployment | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
-| 💾 Backup & recovery drill | Backups, restore testing, runbooks | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
-| 🔷 Azure mini environment | VNets, VMs, RBAC, cost control | ![](https://img.shields.io/badge/-planned-30363d?style=flat-square) |
 | 📟 [Uptime monitoring (site-status)](https://sujan.najusdigital.com/site-status/) | GitHub Actions probes, uptime history, SSL expiry, incident log | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 | 🏠 Home server "delta" ([backup script](https://github.com/sujanchhetri/sujanchhetri.github.io/blob/main/scripts/lab/delta-backup.sh)) | Ubuntu Server, Docker/CasaOS, Tailscale, external storage | ![](https://img.shields.io/badge/-running-3fb950?style=flat-square) |
 
@@ -111,8 +103,6 @@ Every lab has a step-by-step guide, scripts and a write-up in **[sysadmin-labs](
 ![](https://img.shields.io/badge/Google_IT_Support-✓-3fb950?style=flat-square&logo=google&logoColor=white)
 ![](https://img.shields.io/badge/MS_IT_Support_Specialist-✓-3fb950?style=flat-square&logo=microsoft&logoColor=white)
 ![](https://img.shields.io/badge/ITIL_4_Foundation-✓-3fb950?style=flat-square)
-![](https://img.shields.io/badge/MD--102-next-d29922?style=flat-square&logo=microsoft&logoColor=white)
-![](https://img.shields.io/badge/AZ--104-planned-30363d?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ## 🧊 Contributions in 3D
 
