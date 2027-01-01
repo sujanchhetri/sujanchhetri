@@ -103,8 +103,6 @@ Six small sites, each showing one part of running systems, built with Rust, Type
 ![](https://img.shields.io/badge/Google_IT_Support-✓-3fb950?style=flat-square&logo=google&logoColor=white)
 ![](https://img.shields.io/badge/MS_IT_Support_Specialist-✓-3fb950?style=flat-square&logo=microsoft&logoColor=white)
 ![](https://img.shields.io/badge/ITIL_4_Foundation-✓-3fb950?style=flat-square)
-![](https://img.shields.io/badge/MD--102-next-d29922?style=flat-square&logo=microsoft&logoColor=white)
-![](https://img.shields.io/badge/AZ--104-planned-30363d?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ## 🧊 Contributions in 3D
 
